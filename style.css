@@ -1,0 +1,84 @@
+body{
+    background:#e8efff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.card{
+    background:white;
+    width:420px;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 0 18px rgba(0,0,0,0.1);
+}
+
+.card.game{
+    width:700px;
+}
+
+input{
+    width:80%;
+    padding:8px;
+    margin:6px 0;
+    border-radius:5px;
+    border:1px solid #a9c3ff;
+}
+
+button{
+    padding:10px 25px;
+    background:#3a6efc;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#1849ff;
+}
+
+.grid{
+    margin:auto;
+    border-collapse:collapse;
+}
+
+.grid td{
+    width:35px;
+    height:35px;
+    border:1px solid #b2c4ff;
+    font-size:18px;
+    font-weight:bold;
+    text-align:center;
+    position:relative;
+}
+
+.qno{
+    font-size:10px;
+    background:#ff5f5f;
+    color:white;
+    padding:1px 3px;
+    border-radius:50%;
+    position:absolute;
+    top:-4px;
+    right:-4px;
+}
+.setbox{
+    border:1px solid #d0d6ff;
+    padding:10px;
+    margin:5px;
+    border-radius:7px;
+    display:flex;
+    justify-content:space-between;
+}
+.logout{
+    display:block;
+    margin-top:15px;
+}
+.error{
+    color:red;
+}
